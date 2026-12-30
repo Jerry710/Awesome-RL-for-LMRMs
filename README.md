@@ -821,6 +821,8 @@ This section focuses on *how* RL-centric LMRMs maintain cross-modal consistency 
 
 :diamond_shape_with_a_dot_inside: [Kwai Keye-VL Technical Report](https://arxiv.org/abs/2507.01949) [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.01949) [![GitHub Stars](https://img.shields.io/github/stars/Kwai-Keye/Keye?style=social&label=Star)](https://github.com/Kwai-Keye/Keye) 
 
+:diamond_shape_with_a_dot_inside: [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987) [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.02987) [![GitHub Stars](https://img.shields.io/github/stars/Zanette-Labs/TailRL?style=social&label=Star)](https://github.com/Zanette-Labs/TailRL)
+
 
 ## 4. Test-time Inference of RL-centric Multimodal Reasoning
 ### <a id="test-41-sampling"></a>4.1 Sampling
